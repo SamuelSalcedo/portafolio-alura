@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@400;600&display=swap');
+
+:root{
+    --color-primario: #000; 
+    --color-secundario: #ffffff; 
+    --color-terciario: #22c5ee; 
+
+    --fuente-montserrat: 'Montserrat', sans-serif;
+    --fuente-krona: 'Krona One', sans-serif;
+    
+}
+
+* {
+    padding: 0;
+    margin:0;
+}
+
+body{
+    box-sizing: border-box;
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    background: linear-gradient(to bottom right, #032146f6, #418ce2d8);
+
+}
+
+.header__style{
+    border-style:solid;
+    border-radius: 5px;
+    padding: 1rem;
+    position:fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(52, 151, 204, 0.39);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8.7px);
+    -webkit-backdrop-filter: blur(8.7px);
+    border: 1px solid rgba(60, 184, 252, 0.41);
+}
+
+.header__menu{
+    display: flex;
+    gap: 50px;
+    padding: 5px;
+}
+
+.header__menu__link{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2rem;
+    font-weight: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.header__menu__link:hover{
+    border-radius: 16px;
+    box-shadow: 0 8px 60px rgba(124, 166, 172, 0.774);
+    backdrop-filter: blur(3.7px);
+    border: 1px solid rgba(32, 114, 158, 0.41);
+    padding: 8px;
+}
+
+
+.photo__sam__style{
+    width: 70%;
+    margin: 50px;
+    border-radius: 15px;
+}
+.image__failure{
+    width: 370px;
+    border-radius: 15px;
+    margin: 50px;
+}
+
+.contenedor__titulo{
+    background: rgba(6, 104, 156, 0.39);
+    border-radius: 16px;
+
+    border-radius: 15px;
+    padding: 15px;
+    border-style:double;
+}
+
+.titulo-destaque {
+    color: #22D4FD; ;
+}
+
+.presentacion {
+        width: 90%;
+    margin: 4% 9%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.presentacion__fondo{
+    display: flex;
+    flex-direction:row;
+}
+
+.presentacion__contenido{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin: 50px;
+
+    align-items: center;
+    padding: 35px;
+    background: rgba(27, 116, 163, 0.39);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(88, 184, 219, 0.795);
+    backdrop-filter: blur(9.7px);
+    -webkit-backdrop-filter: blur(8.7px);
+    border: 1px solid rgba(60, 184, 252, 0.41);
+}
+
+.presentacion__contenido__secundario{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin: 50px;
+    padding: 55px;
+
+        /* From https://css.glass */
+    background: rgba(123, 196, 236, 0.22);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10.4px);
+    -webkit-backdrop-filter: blur(10.4px);
+    border: 1px solid rgba(123, 196, 236, 0.65);
+}
+
+
+.presentacion__contenido__titulo{
+    font-size: 3rem;
+    font-family: 'Krona One', sans-serif;
+    text-align: center;
+}
+
+.presentacion__contenido__texto{
+    font-size: 1.5rem;
+    font-family: 'Montserrat', sans-serif;
+    text-align: justify;
+}
+
+.presentacion__contenido__texto_secundario{
+    font-size: 2rem;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: justify;
+    padding: 15px;
+    text-align: center;
+}
+
+.presentacion__habilidades{
+    width: 75%;
+  text-align: center;
+  margin: 60px;
+  padding: 55px;
+  background-image: url("/assets/sky.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.presentacion__tecnica{
+    padding: 55px;
+     backdrop-filter: blur(5px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    background-color: rgba(17, 25, 40, 0.75);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.125);
+}
+
+.presentacion__contenido__texto a{
+    text-decoration: none;
+    color: #22D4FD;
+}
+
+.presentacion__enlaces{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+
+.presentacion__enlaces__subtitulo{
+    font-family: 'Krona One', sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+
+.presentacion__enlaces__link{
+      /* background-color: #22D4FD; */
+      border: 2px solid #22D4FD;
+      width: 70%;
+      text-align: center;
+      border-radius: 8px;
+      font-size: 1.5rem;
+      font-weight: 600;
+      padding: 21.5px 0;
+      text-decoration: none;
+      color: #F6F6F6;
+      font-family: 'Montserrat', sans-serif;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+
+.presentacion__enlaces__link:hover{
+    background-color: #0f7c94;
+        box-shadow: 0 4px 30px rgba(88, 184, 219, 0.795);
+
+}
+
+.footer__style{
+    background-color: #033844;
+    padding: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+
+@media (max-width: 1000px) {
+
+    .presentacion{
+        flex-direction: column;
+        width: auto;
+
+    }
+
+    .presentacion__fondo{
+        flex-direction: column;
+        width: auto;
+
+    }
+    .header__menu__link{
+        font-size: x-large;
+    }
+
+    .presentacion__contenido{
+        width: 70%;
+    }
+    .presentacion__contenido__titulo{
+        font-size: x-large;
+    }
+    .header{
+        padding: 5%;
+        size: 1rem;
+    }
+
+    .header__menu{
+        justify-content: center;
+    }
+
+    .presentacion__habilidades{
+        font-size: 1rem;
+    }
+
+    .presentacion__tecnica{
+        font-size: small;
+    }
+}
